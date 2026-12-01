@@ -20,3 +20,11 @@ Un portfolio en forme de petite ville de Paris en 3D. Chaque lieu présente une 
 | La Poste | Contact | [#contact](https://phuongminhngo.github.io/ville/#contact) |
 
 Le site est une seule page HTML (Three.js), publiée avec GitHub Pages.
+
+## Publication et droits
+
+Le site publié est généré par `_build/build.mjs` (JavaScript obscurci et verrouillé sur `phuongminhngo.github.io`, HTML minifié), puis déployé par GitHub Actions (`.github/workflows/pages.yml`). Le code lisible reste dans ce dépôt.
+
+Pour tester en local : `cd _build && npm install && node build.mjs --no-lock`, puis ouvrir `_site/`.
+
+© 2026 Phuong Ngo. Tous droits réservés : voir [LICENSE](LICENSE). Aucune réutilisation sans autorisation écrite.

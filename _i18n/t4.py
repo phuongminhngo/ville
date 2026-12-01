@@ -156,3 +156,4 @@ SRC += [
  ("<i>· SIRH &amp; communication interne</i></span><a class=\"w1\" href=\"#people\">★ Voir mon projet phare</a><button class=\"w2\" type=\"button\">Explorer la ville</button>", "<i>· HRIS &amp; internal communication</i></span><a class=\"w1\" href=\"#people\">★ See my flagship project</a><button class=\"w2\" type=\"button\">Explore the city</button>"),
  ("w.setAttribute('aria-label','Bienvenue')", "w.setAttribute('aria-label','Welcome')"),
 ]
+SRC.append(("© 2026 Phuong Ngo · Tous droits réservés","© 2026 Phuong Ngo · All rights reserved"))
