@@ -1,10 +1,10 @@
 # English translations by index into todo.json (part 1: short and medium strings)
 T={
 0:"2 years",1:"Create",2:"Peach",3:"Roles",4:"Video",5:"video",7:"Close",8:"Back",
-13:"☾ Night",17:"Home",18:"Content",21:"The demo",22:"At night",23:"survey",24:"social media",25:"Listen",
-26:"☂ Rain",27:"❄ Winter",28:"1 project",29:"SHOP",30:"Creation",31:"Defend",32:"Zoom out",34:"In pictures",
+13:"☾ Summer",17:"Home",18:"Content",21:"The demo",22:"At night",23:"survey",24:"social media",25:"Listen",
+26:"☂ Autumn",27:"❄ Winter",28:"1 project",29:"SHOP",30:"Creation",31:"Defend",32:"Zoom out",34:"In pictures",
 35:"Enter ▸",36:"French",37:"Integrate",42:"My role",43:"Open ↗",44:"identity",45:"ABOUT",46:"About",
-52:"☀ Sun",53:"(I am)",54:"1 week",55:"2 projects",56:"3 projects",57:"9 projects",58:"Benefits",59:"Discover",
+52:"☀ Spring",53:"(I am)",54:"1 week",55:"2 projects",56:"3 projects",57:"9 projects",58:"Benefits",59:"Discover",
 60:"Retain",62:"Launch",64:"The market",69:"Strategy",70:"~1 h/month",71:"~2 h/month",72:"event",73:"✥ Legend",
 74:"Ecru Beige",75:"Develop",77:"Experience",78:"The product",79:"The tools",80:"The videos",83:"Set up",84:"media plan",
 85:"testimonial",86:"to the city",87:"events",88:"☰ Contents",92:"The solution",95:"The context",96:"The problem",97:"The result",

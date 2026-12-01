@@ -8,7 +8,7 @@ EXTRA = {
  "Boîte à outils":"Toolbox","Mon CV en 1 page →":"My CV on 1 page →","Vidéo & photo · La Serre":"Video & photo · La Serre","Suivante":"Next",
  "Montre-m’en une":"Show me one","Déjà trouvée":"Already found","Mosaïque trouvée !":"Mosaic found!",
  "Chaque bâtiment rassemble des projets":"Each building gathers projects","Un clic, et tout le projet s’ouvre":"One click, and the whole project opens",
- "Soleil, pluie, neige ou nuit : à vous de choisir":"Sun, rain, snow or night: your choice","Une ville vivante, à explorer librement":"A living city, free to explore",
+ "Printemps, été, automne ou hiver : à vous de choisir":"Spring, summer, autumn or winter: your choice","Une ville vivante, à explorer librement":"A living city, free to explore",
  "Et deux autres portfolios vous attendent":"And two more portfolios are waiting for you","Fermer":"Close","Visite guidée · 18 s":"Guided tour · 18 s",
 }
 # exact pieces of source code replaced in en.html (strings drawn on canvases or glued to numbers)
@@ -37,7 +37,7 @@ SRC = [
  ("say('Bienvenue dans ma ville'", "say('Welcome to my city'"),
  ("say('Chaque bâtiment rassemble des projets'", "say('Each building gathers projects'"),
  ("say('Un clic, et tout le projet s’ouvre'", "say('One click, and the whole project opens'"),
- ("say('Soleil, pluie, neige ou nuit : à vous de choisir'", "say('Sun, rain, snow or night: your choice'"),
+ ("say('Printemps, été, automne ou hiver : à vous de choisir'", "say('Spring, summer, autumn or winter: your choice'"),
  ("say('Une ville vivante, à explorer librement'", "say('A living city, free to explore'"),
  ("say('Et deux autres portfolios vous attendent'", "say('And two more portfolios are waiting for you'"),
  ("const txt='Prochain arrêt : votre équipe !'", "const txt='Next stop: your team!'"),

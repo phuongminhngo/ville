@@ -340,7 +340,7 @@ addEventListener('load',()=>setTimeout(()=>{let ok=false;try{const c=document.cr
  <div class="bar-r"><a class="ib ib-lang lg-lang" id="blang" href="en.html" hreflang="en" lang="en" aria-label="English version" title="English version">EN</a><button class="ib" id="bmenu" aria-label="Menu" aria-expanded="false">⋯</button></div>
  <div class="menu" id="menu" hidden><div class="seg" role="group" aria-label="Vue" hidden><button id="b2d" aria-pressed="false">Plan 2D</button><button id="b3d" aria-pressed="true">3D</button></div>
  <button class="mosc" id="mosc" title="Des mosaïques en pixels sont cachées sur les murs : trouvez-les !">▦ Mosaïques <b id="mosn">0</b>/10</button>
- <div class="moods" role="group" aria-label="Ambiance"><button data-mood="sun" aria-pressed="true">☀ Soleil</button><button data-mood="night" aria-pressed="false">☾ Nuit</button><button data-mood="rain" aria-pressed="false">☂ Pluie</button><button data-mood="snow" aria-pressed="false">❄ Hiver</button></div><button id="bsun" hidden></button><button id="bnight" hidden></button>
+ <div class="moods" role="group" aria-label="Ambiance"><button data-mood="sun" aria-pressed="true">☀ Printemps</button><button data-mood="night" aria-pressed="false">☾ Été</button><button data-mood="rain" aria-pressed="false">☂ Automne</button><button data-mood="snow" aria-pressed="false">❄ Hiver</button></div><button id="bsun" hidden></button><button id="bnight" hidden></button>
  <button class="mi" id="mhelp">✥ Légende</button><button class="mi" id="msky">☁ Remettre le ciel en place</button><button class="mi" id="mall">⌂ Vue d’ensemble</button><button class="mi" id="mlist">☰ Tous les projets</button></div>
 </div>
 <div class="zoom" id="zoom" hidden><button id="zin" aria-label="Zoomer">+</button><button id="zout" aria-label="Dézoomer">−</button><button id="rl" aria-label="Tourner à gauche">⟲</button><button id="rr" aria-label="Tourner à droite">⟳</button><button id="zall" class="wide">Vue d'ensemble</button></div>
@@ -359,7 +359,7 @@ addEventListener('load',()=>setTimeout(()=>{let ok=false;try{const c=document.cr
 <div class="lg-s"><h5>Boussole</h5><ul><li><span>Anneau</span><span>tourner</span></li><li><span>▲ ▼</span><span>incliner, jusqu’en dessous</span></li><li><span>2D / 3D</span><span>vue du dessus</span></li></ul></div>
 </div>
 <div class="lg-b" id="lgp" role="tabpanel" hidden></div>
-<div class="lg-b" id="lgm" role="tabpanel" hidden><div class="lg-s"><h5>Ambiance</h5><div class="moods lg-moods" role="group" aria-label="Ambiance"><button data-mood="sun" aria-pressed="true">☀ Soleil</button><button data-mood="night" aria-pressed="false">☾ Nuit</button><button data-mood="rain" aria-pressed="false">☂ Pluie</button><button data-mood="snow" aria-pressed="false">❄ Hiver</button></div></div>
+<div class="lg-b" id="lgm" role="tabpanel" hidden><div class="lg-s"><h5>Ambiance</h5><div class="moods lg-moods" role="group" aria-label="Ambiance"><button data-mood="sun" aria-pressed="true">☀ Printemps</button><button data-mood="night" aria-pressed="false">☾ Été</button><button data-mood="rain" aria-pressed="false">☂ Automne</button><button data-mood="snow" aria-pressed="false">❄ Hiver</button></div></div>
 <div class="lg-s"><h5>Jeu</h5><button class="lg-btn" id="lgmos">▦ Chasse aux mosaïques <b id="lgmosn">0</b>/10</button></div>
 <div class="lg-s"><h5>Vue</h5><button class="lg-btn" id="lgall">⌂ Vue d’ensemble</button></div></div></aside>
 <div class="hint" id="hint">Cliquez sur un musée pour voir ses projets</div>
@@ -1534,7 +1534,7 @@ function tourSetup(){
   cur.style.transform+=' scale(.85)';await wait(120);openCard('nghile_c');$('dtip').hidden=true;cur.style.opacity=0;const vid=document.querySelector('#card video');if(vid){vid.muted=true;vid.play().catch(()=>{});}
   const c=$('card');await wait(1100);await during(1500,k=>{c.scrollTop=ease(k)*Math.min(520,c.scrollHeight-c.clientHeight);});await wait(300);}
   // 4 · the whole tower through the four seasons
-  say('Soleil, pluie, neige ou nuit : à vous de choisir','4 / 7');closeCard();exitMuseum(true);setMood('sun');const T=CITY.LM.tour.position;CITY.focus(T.x,T.z,13);CITY.tgtT.set(T.x,3.6,T.z);CITY.tilt(.42);await wait(600);CITY.sparkle(12);
+  say('Printemps, été, automne ou hiver : à vous de choisir','4 / 7');closeCard();exitMuseum(true);setMood('sun');const T=CITY.LM.tour.position;CITY.focus(T.x,T.z,13);CITY.tgtT.set(T.x,3.6,T.z);CITY.tilt(.42);await wait(600);CITY.sparkle(12);
   {let m=0;const seq=['sun','rain','snow','night'];await during(3600,k=>{const i=Math.min(3,Math.floor(k*4));if(i!==m){m=i;setMood(seq[i]);CITY.sparkle(4);}CITY.rotate(.0018);});}
   // 5 · streets, animals and the métro
   setMood('sun');say('Une ville vivante, à explorer librement','5 / 7');const tr=CITY.train[5].position;CITY.flyTo(tr.x,tr.z,8);CITY.tilt(.55);
