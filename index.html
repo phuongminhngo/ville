@@ -2419,7 +2419,7 @@ window.OPT='combo';const SM0=true,CB=true;
     const sk=[];for(let i=0;i<4;i++){const k=critter([COL.rabbit,COL.cat,COL.duck,COL.peng][i],.75,0);R.add(k);sk.push([k,i/4*Math.PI*2,i%2?.85:1.1]);}
     anims.push(t=>{if(!X.visible)return;sk.forEach(([k,a0,r],i)=>{const a=a0+t*(.5+i*.05);k.position.set(Math.cos(a)*r,.05,Math.sin(a)*r*.7);k.rotation.y=-a;k.rotation.z=Math.sin(t*4+i)*.08;});});}}
   // market chalets
-  {const s=find([[8.5,6.8],[-9.5,8.8],[3,-9.2],[-5,9.6]],1.6);if(s){const M2=new THREE.Group();M2.position.set(s[0],0,s[1]);M2.rotation.y=Math.atan2(s[0]-OX,s[1]-OZ);X.add(M2);
+  {const s=find([[-4.4,-2.75],[8.5,6.8],[-9.5,8.8],[3,-9.2],[-5,9.6]],1.6);if(s){const M2=new THREE.Group();M2.position.set(s[0],0,s[1]);M2.rotation.y=Math.atan2(s[0]-OX,s[1]-OZ);X.add(M2);
     const wd=[0x9a6a44,0x8a5a3a,0xa77a50];for(let i=0;i<4;i++){const c=new THREE.Group();c.position.set(-1.2+i*.8,0,0);M2.add(c);
      at(mesh(new THREE.BoxGeometry(.62,.42,.5),wd[i%3]),c,0,.21,0);const rf=mesh(new THREE.CylinderGeometry(.01,.48,.28,4,1).rotateY(Math.PI/4),0xf3f6fa);rf.scale.set(1,1,.8);rf.position.y=.56;c.add(rf);
      const win=new THREE.Mesh(new THREE.PlaneGeometry(.44,.2),new THREE.MeshBasicMaterial({color:0xffd27a}));win.position.set(0,.26,.252);c.add(win);at(mesh(new THREE.BoxGeometry(.6,.04,.14),0xe6dfcf),c,0,.16,.3);
